@@ -3,3 +3,16 @@
 
 # MacOS
 .DS_Store
+# JetBrains IDEs
+# .idea folder files that should be ignored
+/shelf/
+/workspace.xml
+# Editor-based HTTP Client requests
+/httpRequests/
+# Datasource local storage ignored files
+/dataSources/
+/dataSources.local.xml
+
+# For a more nuclear option (not generally recommended for shared projects, but useful for personal config)
+# you can uncomment the following to ignore the entire .idea folder:
+/.idea/

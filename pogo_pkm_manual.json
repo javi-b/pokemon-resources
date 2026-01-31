@@ -259,42 +259,6 @@
         ]
     },
     {
-        "id": 718,
-        "name": "Zygarde",
-        "form": "Normal",
-        "shadow_released": false
-    },
-    {
-        "id": 718,
-        "name": "Zygarde",
-        "form": "Complete",
-        "shadow_released": false
-    },
-    {
-        "id": 718,
-        "name": "Zygarde",
-        "form": "Complete_fifty_percent",
-        "shadow_released": false
-    },
-    {
-        "id": 718,
-        "name": "Zygarde",
-        "form": "Complete_ten_percent",
-        "shadow_released": false
-    },
-    {
-        "id": 718,
-        "name": "Zygarde",
-        "form": "Fifty_percent",
-        "shadow_released": false
-    },
-    {
-        "id": 718,
-        "name": "Zygarde",
-        "form": "Ten_percent",
-        "shadow_released": false
-    },
-    {
         "id": 800,
         "name": "Necrozma",
         "form": "Normal",
