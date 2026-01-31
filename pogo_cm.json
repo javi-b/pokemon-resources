@@ -2063,28 +2063,73 @@
     {
         "name": "Thunder Cage",
         "type": "Electric",
-        "power": 1.0,
+        "power": 220.0,
         "duration": 3300,
         "damage_window_start": 1880,
         "damage_window_end": 3200,
-        "energy_delta": -1
+        "energy_delta": -100
+    },
+    {
+        "name": "482",
+        "type": "Dragon",
+        "power": 215.0,
+        "duration": 1500,
+        "damage_window_start": 900,
+        "damage_window_end": 1400,
+        "energy_delta": -100
+    },
+    {
+        "name": "Clanging Scales",
+        "type": "Dragon",
+        "power": 120.0,
+        "duration": 3300,
+        "damage_window_start": 1880,
+        "damage_window_end": 3200,
+        "energy_delta": -100
     },
     {
         "name": "Crush Grip",
         "type": "Normal",
-        "power": 1.0,
+        "power": 210.0,
         "duration": 1800,
         "damage_window_start": 700,
         "damage_window_end": 1700,
-        "energy_delta": -1
+        "energy_delta": -100
     },
     {
         "name": "Dragon Energy",
         "type": "Dragon",
-        "power": 1.0,
+        "power": 155.0,
         "duration": 3300,
         "damage_window_start": 1880,
         "damage_window_end": 3200,
-        "energy_delta": -1
+        "energy_delta": -50
+    },
+    {
+        "name": "487",
+        "type": "Water",
+        "power": 55.0,
+        "duration": 3500,
+        "damage_window_start": 2050,
+        "damage_window_end": 3100,
+        "energy_delta": -33
+    },
+    {
+        "name": "488",
+        "type": "Water",
+        "power": 65.0,
+        "duration": 3500,
+        "damage_window_start": 2050,
+        "damage_window_end": 3100,
+        "energy_delta": -33
+    },
+    {
+        "name": "489",
+        "type": "Fighting",
+        "power": 120.0,
+        "duration": 2000,
+        "damage_window_start": 1200,
+        "damage_window_end": 1600,
+        "energy_delta": -50
     }
 ]

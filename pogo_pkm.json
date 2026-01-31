@@ -149,7 +149,8 @@
         "cm": [
             "Sludge Bomb",
             "Petal Blizzard",
-            "Solar Beam"
+            "Solar Beam",
+            "Sludge"
         ],
         "elite_cm": [
             "Frenzy Plant"
@@ -191,7 +192,8 @@
         "cm": [
             "Sludge Bomb",
             "Petal Blizzard",
-            "Solar Beam"
+            "Solar Beam",
+            "Sludge"
         ],
         "elite_cm": [
             "Frenzy Plant"
@@ -220,7 +222,8 @@
         "cm": [
             "Sludge Bomb",
             "Petal Blizzard",
-            "Solar Beam"
+            "Solar Beam",
+            "Sludge"
         ],
         "elite_cm": [
             "Frenzy Plant"
@@ -393,7 +396,8 @@
         "cm": [
             "Fire Blast",
             "Dragon Claw",
-            "Overheat"
+            "Overheat",
+            "Air Cutter"
         ],
         "elite_fm": [
             "Ember",
@@ -452,7 +456,8 @@
         "cm": [
             "Fire Blast",
             "Dragon Claw",
-            "Overheat"
+            "Overheat",
+            "Air Cutter"
         ],
         "elite_fm": [
             "Ember",
@@ -487,7 +492,8 @@
         "cm": [
             "Fire Blast",
             "Dragon Claw",
-            "Overheat"
+            "Overheat",
+            "Air Cutter"
         ],
         "elite_fm": [
             "Ember",
@@ -789,6 +795,29 @@
         "released": true
     },
     {
+        "id": 10,
+        "name": "Caterpie",
+        "form": "Normal",
+        "types": [
+            "Bug"
+        ],
+        "stats": {
+            "baseStamina": 128,
+            "baseAttack": 55,
+            "baseDefense": 55
+        },
+        "fm": [
+            "Bug Bite",
+            "Tackle"
+        ],
+        "cm": [
+            "Struggle"
+        ],
+        "shadow": true,
+        "shadow_released": true,
+        "released": true
+    },
+    {
         "id": 11,
         "name": "Metapod",
         "form": "Normal",
@@ -806,6 +835,58 @@
         ],
         "cm": [
             "Struggle"
+        ],
+        "shadow": true,
+        "shadow_released": false,
+        "released": true
+    },
+    {
+        "id": 11,
+        "name": "Metapod",
+        "form": "Normal",
+        "types": [
+            "Bug"
+        ],
+        "stats": {
+            "baseStamina": 137,
+            "baseAttack": 45,
+            "baseDefense": 80
+        },
+        "fm": [
+            "Bug Bite",
+            "Tackle"
+        ],
+        "cm": [
+            "Struggle"
+        ],
+        "shadow": true,
+        "shadow_released": true,
+        "released": true
+    },
+    {
+        "id": 12,
+        "name": "Butterfree",
+        "form": "Normal",
+        "types": [
+            "Bug",
+            "Flying"
+        ],
+        "stats": {
+            "baseStamina": 155,
+            "baseAttack": 167,
+            "baseDefense": 137
+        },
+        "fm": [
+            "Struggle Bug",
+            "Confusion"
+        ],
+        "cm": [
+            "Bug Buzz",
+            "Psychic",
+            "Signal Beam"
+        ],
+        "elite_fm": [
+            "Bug Bite"
         ],
         "shadow": true,
         "shadow_released": false,
@@ -837,7 +918,7 @@
             "Bug Bite"
         ],
         "shadow": true,
-        "shadow_released": false,
+        "shadow_released": true,
         "released": true
     },
     {
@@ -951,7 +1032,8 @@
         },
         "fm": [
             "Infestation",
-            "Poison Jab"
+            "Poison Jab",
+            "Poison Sting"
         ],
         "cm": [
             "Sludge Bomb",
@@ -997,7 +1079,8 @@
         },
         "fm": [
             "Infestation",
-            "Poison Jab"
+            "Poison Jab",
+            "Poison Sting"
         ],
         "cm": [
             "Sludge Bomb",
@@ -1329,7 +1412,8 @@
             "Aerial Ace",
             "Drill Run",
             "Sky Attack",
-            "Fly"
+            "Fly",
+            "Drill Peck"
         ],
         "elite_cm": [
             "Twister"
@@ -1409,7 +1493,8 @@
         "fm": [
             "Bite",
             "Acid",
-            "Dragon Tail"
+            "Dragon Tail",
+            "Poison Sting"
         ],
         "cm": [
             "Dark Pulse",
@@ -1436,7 +1521,8 @@
         "fm": [
             "Bite",
             "Acid",
-            "Dragon Tail"
+            "Dragon Tail",
+            "Poison Sting"
         ],
         "cm": [
             "Dark Pulse",
@@ -2857,6 +2943,38 @@
     {
         "id": 25,
         "name": "Pikachu",
+        "form": "Normal",
+        "types": [
+            "Electric"
+        ],
+        "stats": {
+            "baseStamina": 111,
+            "baseAttack": 112,
+            "baseDefense": 96
+        },
+        "fm": [
+            "Thunder Shock",
+            "Quick Attack"
+        ],
+        "cm": [
+            "Discharge",
+            "Thunderbolt",
+            "Wild Charge"
+        ],
+        "elite_fm": [
+            "Present"
+        ],
+        "elite_cm": [
+            "Surf",
+            "Thunder"
+        ],
+        "shadow": false,
+        "shadow_released": false,
+        "released": true
+    },
+    {
+        "id": 25,
+        "name": "Pikachu",
         "form": "Winter_2020",
         "types": [
             "Electric"
@@ -2909,7 +3027,8 @@
             "Thunder Punch",
             "Wild Charge",
             "Skull Bash",
-            "Trailblaze"
+            "Trailblaze",
+            "Surf"
         ],
         "elite_cm": [
             "Thunder"
@@ -2941,7 +3060,9 @@
             "Thunder Punch",
             "Wild Charge",
             "Grass Knot",
-            "Trailblaze"
+            "Trailblaze",
+            "Surf",
+            "Psyshock"
         ],
         "shadow": false,
         "shadow_released": false,
@@ -2970,7 +3091,8 @@
             "Thunder Punch",
             "Wild Charge",
             "Skull Bash",
-            "Trailblaze"
+            "Trailblaze",
+            "Surf"
         ],
         "elite_cm": [
             "Thunder"
@@ -3272,7 +3394,9 @@
         },
         "fm": [
             "Poison Jab",
-            "Bite"
+            "Bite",
+            "Poison Sting",
+            "Mud Slap"
         ],
         "cm": [
             "Earthquake",
@@ -3300,7 +3424,9 @@
         },
         "fm": [
             "Poison Jab",
-            "Bite"
+            "Bite",
+            "Poison Sting",
+            "Mud Slap"
         ],
         "cm": [
             "Earthquake",
@@ -3431,7 +3557,8 @@
         "fm": [
             "Poison Jab",
             "Iron Tail",
-            "Double Kick"
+            "Double Kick",
+            "Poison Sting"
         ],
         "cm": [
             "Earthquake",
@@ -3463,7 +3590,8 @@
         "fm": [
             "Poison Jab",
             "Iron Tail",
-            "Double Kick"
+            "Double Kick",
+            "Poison Sting"
         ],
         "cm": [
             "Earthquake",
@@ -4446,7 +4574,8 @@
         },
         "fm": [
             "Scratch",
-            "Metal Claw"
+            "Metal Claw",
+            "Metal Sound"
         ],
         "cm": [
             "Night Slash",
@@ -4566,6 +4695,31 @@
         ],
         "elite_cm": [
             "Night Slash"
+        ],
+        "shadow": true,
+        "shadow_released": true,
+        "released": true
+    },
+    {
+        "id": 54,
+        "name": "Psyduck",
+        "form": "Normal",
+        "types": [
+            "Water"
+        ],
+        "stats": {
+            "baseStamina": 137,
+            "baseAttack": 122,
+            "baseDefense": 95
+        },
+        "fm": [
+            "Water Gun",
+            "Zen Headbutt"
+        ],
+        "cm": [
+            "Psybeam",
+            "Aqua Tail",
+            "Cross Chop"
         ],
         "shadow": true,
         "shadow_released": true,
@@ -5674,7 +5828,8 @@
         },
         "fm": [
             "Acid",
-            "Poison Jab"
+            "Poison Jab",
+            "Poison Sting"
         ],
         "cm": [
             "Hydro Pump",
@@ -6241,7 +6396,8 @@
             "Water Pulse",
             "Psychic",
             "Ice Beam",
-            "Scald"
+            "Scald",
+            "Drain Punch"
         ],
         "elite_cm": [
             "Surf"
@@ -6284,7 +6440,8 @@
             "Water Pulse",
             "Psychic",
             "Ice Beam",
-            "Scald"
+            "Scald",
+            "Drain Punch"
         ],
         "elite_cm": [
             "Surf"
@@ -6328,7 +6485,8 @@
             "Psychic",
             "Sludge Bomb",
             "Scald",
-            "Brutal Swing"
+            "Brutal Swing",
+            "Drain Punch"
         ],
         "elite_cm": [
             "Surf"
@@ -6358,7 +6516,8 @@
             "Water Pulse",
             "Psychic",
             "Ice Beam",
-            "Scald"
+            "Scald",
+            "Drain Punch"
         ],
         "elite_cm": [
             "Surf"
@@ -6623,12 +6782,14 @@
         },
         "fm": [
             "Feint Attack",
-            "Steel Wing"
+            "Steel Wing",
+            "Peck"
         ],
         "cm": [
             "Drill Peck",
             "Aerial Ace",
-            "Brave Bird"
+            "Brave Bird",
+            "Trailblaze"
         ],
         "elite_cm": [
             "Air Cutter"
@@ -7016,6 +7177,69 @@
         "released": true
     },
     {
+        "id": 92,
+        "name": "Gastly",
+        "form": "Normal",
+        "types": [
+            "Ghost",
+            "Poison"
+        ],
+        "stats": {
+            "baseStamina": 102,
+            "baseAttack": 186,
+            "baseDefense": 67
+        },
+        "fm": [
+            "Lick",
+            "Astonish"
+        ],
+        "cm": [
+            "Night Shade",
+            "Dark Pulse",
+            "Sludge Bomb"
+        ],
+        "elite_fm": [
+            "Sucker Punch"
+        ],
+        "elite_cm": [
+            "Ominous Wind"
+        ],
+        "shadow": true,
+        "shadow_released": true,
+        "released": true
+    },
+    {
+        "id": 93,
+        "name": "Haunter",
+        "form": "Normal",
+        "types": [
+            "Ghost",
+            "Poison"
+        ],
+        "stats": {
+            "baseStamina": 128,
+            "baseAttack": 223,
+            "baseDefense": 107
+        },
+        "fm": [
+            "Shadow Claw",
+            "Astonish"
+        ],
+        "cm": [
+            "Shadow Punch",
+            "Dark Pulse",
+            "Sludge Bomb",
+            "Shadow Ball",
+            "Ice Punch"
+        ],
+        "elite_fm": [
+            "Lick"
+        ],
+        "shadow": true,
+        "shadow_released": true,
+        "released": true
+    },
+    {
         "id": 93,
         "name": "Haunter",
         "form": "Normal",
@@ -7067,7 +7291,8 @@
         "cm": [
             "Shadow Ball",
             "Focus Blast",
-            "Sludge Bomb"
+            "Sludge Bomb",
+            "Drain Punch"
         ],
         "elite_fm": [
             "Lick"
@@ -7116,7 +7341,8 @@
         "cm": [
             "Shadow Ball",
             "Focus Blast",
-            "Sludge Bomb"
+            "Sludge Bomb",
+            "Drain Punch"
         ],
         "elite_fm": [
             "Lick"
@@ -7165,7 +7391,8 @@
         "cm": [
             "Shadow Ball",
             "Focus Blast",
-            "Sludge Bomb"
+            "Sludge Bomb",
+            "Drain Punch"
         ],
         "elite_fm": [
             "Lick"
@@ -8068,7 +8295,8 @@
         "cm": [
             "Hyper Beam",
             "Stomp",
-            "Power Whip"
+            "Power Whip",
+            "Wrap"
         ],
         "elite_cm": [
             "Body Slam"
@@ -8319,6 +8547,31 @@
         ],
         "shadow": true,
         "shadow_released": true,
+        "released": true
+    },
+    {
+        "id": 113,
+        "name": "Chansey",
+        "form": "Normal",
+        "types": [
+            "Normal"
+        ],
+        "stats": {
+            "baseStamina": 487,
+            "baseAttack": 60,
+            "baseDefense": 128
+        },
+        "fm": [
+            "Pound",
+            "Zen Headbutt"
+        ],
+        "cm": [
+            "Psychic",
+            "Hyper Beam",
+            "Dazzling Gleam"
+        ],
+        "shadow": false,
+        "shadow_released": false,
         "released": true
     },
     {
@@ -8670,7 +8923,7 @@
             "Bubble Beam",
             "Power Gem"
         ],
-        "shadow": false,
+        "shadow": true,
         "shadow_released": false,
         "released": true
     },
@@ -8704,7 +8957,7 @@
         "elite_fm": [
             "Tackle"
         ],
-        "shadow": false,
+        "shadow": true,
         "shadow_released": false,
         "released": true
     },
@@ -10261,7 +10514,8 @@
         "cm": [
             "Futuresight",
             "Ancient Power",
-            "Brave Bird"
+            "Brave Bird",
+            "Fly"
         ],
         "shadow": true,
         "shadow_released": false,
@@ -10350,7 +10604,8 @@
         "cm": [
             "Close Combat",
             "Ancient Power",
-            "Brave Bird"
+            "Brave Bird",
+            "Fly"
         ],
         "shadow": true,
         "shadow_released": false,
@@ -10439,7 +10694,8 @@
         "cm": [
             "Payback",
             "Ancient Power",
-            "Brave Bird"
+            "Brave Bird",
+            "Fly"
         ],
         "shadow": true,
         "shadow_released": false,
@@ -10602,7 +10858,8 @@
             "Hyper Beam",
             "Outrage",
             "Dragon Claw",
-            "Super Power"
+            "Super Power",
+            "Thunder Punch"
         ],
         "elite_cm": [
             "Draco Meteor",
@@ -10635,7 +10892,8 @@
             "Hyper Beam",
             "Outrage",
             "Dragon Claw",
-            "Super Power"
+            "Super Power",
+            "Thunder Punch"
         ],
         "elite_cm": [
             "Draco Meteor",
@@ -11826,12 +12084,14 @@
         },
         "fm": [
             "Air Slash",
-            "Feint Attack"
+            "Feint Attack",
+            "Peck"
         ],
         "cm": [
             "Ominous Wind",
             "Futuresight",
-            "Aerial Ace"
+            "Aerial Ace",
+            "Psyshock"
         ],
         "shadow": true,
         "shadow_released": true,
@@ -12620,7 +12880,8 @@
             "Earthquake",
             "Stone Edge",
             "Acid Spray",
-            "Mud Bomb"
+            "Mud Bomb",
+            "Drain Punch"
         ],
         "elite_cm": [
             "Aqua Tail"
@@ -12651,7 +12912,8 @@
             "Earthquake",
             "Stone Edge",
             "Acid Spray",
-            "Mud Bomb"
+            "Mud Bomb",
+            "Drain Punch"
         ],
         "elite_cm": [
             "Aqua Tail"
@@ -12968,7 +13230,8 @@
             "Futuresight",
             "Shadow Ball",
             "Sludge Wave",
-            "Scald"
+            "Scald",
+            "Psyshock"
         ],
         "elite_cm": [
             "Surf"
@@ -14171,7 +14434,7 @@
             "Fell Stinger",
             "Scald"
         ],
-        "shadow": false,
+        "shadow": true,
         "shadow_released": false,
         "released": true
     },
@@ -14199,8 +14462,8 @@
             "Dark Pulse",
             "Shadow Ball"
         ],
-        "shadow": false,
-        "shadow_released": false,
+        "shadow": true,
+        "shadow_released": true,
         "released": true
     },
     {
@@ -14228,8 +14491,8 @@
             "Fell Stinger",
             "Scald"
         ],
-        "shadow": false,
-        "shadow_released": false,
+        "shadow": true,
+        "shadow_released": true,
         "released": true
     },
     {
@@ -15200,7 +15463,8 @@
             "Hydro Pump",
             "Blizzard",
             "Outrage",
-            "Octazooka"
+            "Octazooka",
+            "Swift"
         ],
         "elite_fm": [
             "Water Gun"
@@ -15230,7 +15494,8 @@
             "Hydro Pump",
             "Blizzard",
             "Outrage",
-            "Octazooka"
+            "Octazooka",
+            "Swift"
         ],
         "elite_fm": [
             "Water Gun"
@@ -15607,6 +15872,34 @@
         "released": true
     },
     {
+        "id": 242,
+        "name": "Blissey",
+        "form": "Normal",
+        "types": [
+            "Normal"
+        ],
+        "stats": {
+            "baseStamina": 496,
+            "baseAttack": 129,
+            "baseDefense": 169
+        },
+        "fm": [
+            "Pound",
+            "Zen Headbutt"
+        ],
+        "cm": [
+            "Psychic",
+            "Hyper Beam",
+            "Dazzling Gleam"
+        ],
+        "elite_cm": [
+            "Wild Charge"
+        ],
+        "shadow": false,
+        "shadow_released": false,
+        "released": true
+    },
+    {
         "id": 243,
         "name": "Raikou",
         "form": "Normal",
@@ -15626,7 +15919,8 @@
             "Thunder",
             "Thunderbolt",
             "Wild Charge",
-            "Shadow Ball"
+            "Shadow Ball",
+            "Aura Sphere"
         ],
         "shadow": true,
         "shadow_released": true,
@@ -15653,7 +15947,8 @@
             "Thunder",
             "Thunderbolt",
             "Wild Charge",
-            "Shadow Ball"
+            "Shadow Ball",
+            "Aura Sphere"
         ],
         "shadow": true,
         "shadow_released": true,
@@ -15680,7 +15975,8 @@
             "Thunder",
             "Thunderbolt",
             "Wild Charge",
-            "Shadow Ball"
+            "Shadow Ball",
+            "Aura Sphere"
         ],
         "shadow": true,
         "shadow_released": true,
@@ -16080,7 +16376,8 @@
         "cm": [
             "Sky Attack",
             "Hydro Pump",
-            "Futuresight"
+            "Futuresight",
+            "Fly"
         ],
         "elite_cm": [
             "Aeroblast"
@@ -16110,7 +16407,8 @@
         "cm": [
             "Sky Attack",
             "Hydro Pump",
-            "Futuresight"
+            "Futuresight",
+            "Fly"
         ],
         "elite_cm": [
             "Aeroblast"
@@ -16140,7 +16438,8 @@
         "cm": [
             "Sky Attack",
             "Hydro Pump",
-            "Futuresight"
+            "Futuresight",
+            "Fly"
         ],
         "elite_cm": [
             "Aeroblast"
@@ -16271,7 +16570,8 @@
             "Psychic",
             "Dazzling Gleam",
             "Seed Bomb",
-            "Leaf Storm"
+            "Leaf Storm",
+            "Aura Sphere"
         ],
         "elite_fm": [
             "Magical Leaf"
@@ -18364,7 +18664,8 @@
             "Power Gem",
             "Foul Play",
             "Shadow Sneak",
-            "Dazzling Gleam"
+            "Dazzling Gleam",
+            "Drain Punch"
         ],
         "shadow": true,
         "shadow_released": true,
@@ -18404,7 +18705,8 @@
             "Power Gem",
             "Foul Play",
             "Shadow Sneak",
-            "Dazzling Gleam"
+            "Dazzling Gleam",
+            "Drain Punch"
         ],
         "shadow": true,
         "shadow_released": false,
@@ -18444,7 +18746,8 @@
             "Power Gem",
             "Foul Play",
             "Shadow Sneak",
-            "Dazzling Gleam"
+            "Dazzling Gleam",
+            "Drain Punch"
         ],
         "shadow": true,
         "shadow_released": true,
@@ -18564,7 +18867,8 @@
         },
         "fm": [
             "Tackle",
-            "Metal Claw"
+            "Metal Claw",
+            "Metal Sound"
         ],
         "cm": [
             "Iron Head",
@@ -18590,7 +18894,8 @@
         },
         "fm": [
             "Tackle",
-            "Metal Claw"
+            "Metal Claw",
+            "Metal Sound"
         ],
         "cm": [
             "Iron Head",
@@ -18616,7 +18921,8 @@
         },
         "fm": [
             "Metal Claw",
-            "Iron Tail"
+            "Iron Tail",
+            "Metal Sound"
         ],
         "cm": [
             "Body Slam",
@@ -18643,7 +18949,8 @@
         },
         "fm": [
             "Metal Claw",
-            "Iron Tail"
+            "Iron Tail",
+            "Metal Sound"
         ],
         "cm": [
             "Body Slam",
@@ -18671,7 +18978,8 @@
         "fm": [
             "Dragon Tail",
             "Iron Tail",
-            "Smack Down"
+            "Smack Down",
+            "Metal Sound"
         ],
         "cm": [
             "Thunder",
@@ -18712,7 +19020,8 @@
         "fm": [
             "Dragon Tail",
             "Iron Tail",
-            "Smack Down"
+            "Smack Down",
+            "Metal Sound"
         ],
         "cm": [
             "Thunder",
@@ -19191,6 +19500,19 @@
         ],
         "shadow": true,
         "shadow_released": true,
+        "mega": [
+            {
+                "types": [
+                    "Water",
+                    "Dark"
+                ],
+                "stats": {
+                    "baseStamina": 172,
+                    "baseAttack": 289,
+                    "baseDefense": 144
+                }
+            }
+        ],
         "released": true
     },
     {
@@ -19217,6 +19539,19 @@
         ],
         "shadow": true,
         "shadow_released": true,
+        "mega": [
+            {
+                "types": [
+                    "Water",
+                    "Dark"
+                ],
+                "stats": {
+                    "baseStamina": 172,
+                    "baseAttack": 289,
+                    "baseDefense": 144
+                }
+            }
+        ],
         "released": true
     },
     {
@@ -19240,6 +19575,60 @@
             "Heavy Slam",
             "Water Pulse",
             "Body Slam",
+            "Scald"
+        ],
+        "shadow": true,
+        "shadow_released": true,
+        "released": true
+    },
+    {
+        "id": 320,
+        "name": "Wailmer",
+        "form": "Normal",
+        "types": [
+            "Water"
+        ],
+        "stats": {
+            "baseStamina": 277,
+            "baseAttack": 136,
+            "baseDefense": 68
+        },
+        "fm": [
+            "Splash",
+            "Water Gun",
+            "Rollout"
+        ],
+        "cm": [
+            "Heavy Slam",
+            "Water Pulse",
+            "Body Slam",
+            "Scald"
+        ],
+        "shadow": true,
+        "shadow_released": true,
+        "released": true
+    },
+    {
+        "id": 321,
+        "name": "Wailord",
+        "form": "Normal",
+        "types": [
+            "Water"
+        ],
+        "stats": {
+            "baseStamina": 347,
+            "baseAttack": 175,
+            "baseDefense": 87
+        },
+        "fm": [
+            "Zen Headbutt",
+            "Water Gun",
+            "Rollout"
+        ],
+        "cm": [
+            "Surf",
+            "Blizzard",
+            "Hyper Beam",
             "Scald"
         ],
         "shadow": true,
@@ -19325,6 +19714,19 @@
         ],
         "shadow": true,
         "shadow_released": true,
+        "mega": [
+            {
+                "types": [
+                    "Fire",
+                    "Ground"
+                ],
+                "stats": {
+                    "baseStamina": 172,
+                    "baseAttack": 253,
+                    "baseDefense": 183
+                }
+            }
+        ],
         "released": true
     },
     {
@@ -19346,7 +19748,8 @@
         "cm": [
             "Overheat",
             "Solar Beam",
-            "Earthquake"
+            "Earthquake",
+            "Flame Wheel"
         ],
         "shadow": false,
         "shadow_released": false,
@@ -20062,7 +20465,8 @@
             "Dragon Claw",
             "Stone Edge",
             "Boomburst",
-            "Scorching Sands"
+            "Scorching Sands",
+            "Sand Tomb"
         ],
         "elite_cm": [
             "Earth Power"
@@ -20094,7 +20498,8 @@
             "Dragon Claw",
             "Stone Edge",
             "Boomburst",
-            "Scorching Sands"
+            "Scorching Sands",
+            "Sand Tomb"
         ],
         "elite_cm": [
             "Earth Power"
@@ -20239,7 +20644,7 @@
             "Aerial Ace",
             "Ice Beam"
         ],
-        "shadow": false,
+        "shadow": true,
         "shadow_released": false,
         "released": true
     },
@@ -20263,12 +20668,13 @@
         "cm": [
             "Sky Attack",
             "Dazzling Gleam",
-            "Dragon Pulse"
+            "Dragon Pulse",
+            "Flamethrower"
         ],
         "elite_cm": [
             "Moonblast"
         ],
-        "shadow": false,
+        "shadow": true,
         "shadow_released": false,
         "mega": [
             {
@@ -20521,7 +20927,7 @@
             "Psybeam",
             "Dig"
         ],
-        "shadow": false,
+        "shadow": true,
         "shadow_released": false,
         "released": true
     },
@@ -20553,7 +20959,7 @@
             "Rock Tomb",
             "Scorching Sands"
         ],
-        "shadow": false,
+        "shadow": true,
         "shadow_released": false,
         "released": true
     },
@@ -20817,7 +21223,8 @@
         "cm": [
             "Surf",
             "Blizzard",
-            "Hyper Beam"
+            "Hyper Beam",
+            "Wrap"
         ],
         "shadow": true,
         "shadow_released": false,
@@ -21248,7 +21655,6 @@
         "cm": [
             "Energy Ball",
             "Shadow Ball",
-            "Psyshock",
             "Psyshock"
         ],
         "shadow": false,
@@ -21495,7 +21901,8 @@
         "cm": [
             "Aurora Beam",
             "Body Slam",
-            "Water Pulse"
+            "Water Pulse",
+            "Surf"
         ],
         "shadow": true,
         "shadow_released": true,
@@ -21521,7 +21928,8 @@
         "cm": [
             "Aurora Beam",
             "Body Slam",
-            "Water Pulse"
+            "Water Pulse",
+            "Surf"
         ],
         "shadow": true,
         "shadow_released": true,
@@ -21785,7 +22193,8 @@
         "cm": [
             "Flamethrower",
             "Dragon Pulse",
-            "Twister"
+            "Twister",
+            "Crunch"
         ],
         "shadow": true,
         "shadow_released": true,
@@ -21810,7 +22219,8 @@
         "cm": [
             "Flamethrower",
             "Dragon Pulse",
-            "Twister"
+            "Twister",
+            "Crunch"
         ],
         "shadow": true,
         "shadow_released": true,
@@ -21838,7 +22248,9 @@
             "Fire Blast",
             "Hydro Pump",
             "Draco Meteor",
-            "Fly"
+            "Fly",
+            "Brutal Swing",
+            "Crunch"
         ],
         "elite_cm": [
             "Outrage"
@@ -21882,7 +22294,9 @@
             "Fire Blast",
             "Hydro Pump",
             "Draco Meteor",
-            "Fly"
+            "Fly",
+            "Brutal Swing",
+            "Crunch"
         ],
         "elite_cm": [
             "Outrage"
@@ -21965,7 +22379,8 @@
         },
         "fm": [
             "Zen Headbutt",
-            "Metal Claw"
+            "Metal Claw",
+            "Fury Cutter"
         ],
         "cm": [
             "Psychic",
@@ -21991,7 +22406,8 @@
         },
         "fm": [
             "Zen Headbutt",
-            "Metal Claw"
+            "Metal Claw",
+            "Fury Cutter"
         ],
         "cm": [
             "Psychic",
@@ -22017,18 +22433,35 @@
         },
         "fm": [
             "Bullet Punch",
-            "Zen Headbutt"
+            "Zen Headbutt",
+            "Fury Cutter"
         ],
         "cm": [
             "Psychic",
             "Flash Cannon",
             "Earthquake"
         ],
+        "elite_fm": [
+            "Shadow Claw"
+        ],
         "elite_cm": [
             "Meteor Mash"
         ],
         "shadow": true,
         "shadow_released": true,
+        "mega": [
+            {
+                "types": [
+                    "Steel",
+                    "Psychic"
+                ],
+                "stats": {
+                    "baseStamina": 190,
+                    "baseAttack": 300,
+                    "baseDefense": 289
+                }
+            }
+        ],
         "released": true
     },
     {
@@ -22046,18 +22479,35 @@
         },
         "fm": [
             "Bullet Punch",
-            "Zen Headbutt"
+            "Zen Headbutt",
+            "Fury Cutter"
         ],
         "cm": [
             "Psychic",
             "Flash Cannon",
             "Earthquake"
         ],
+        "elite_fm": [
+            "Shadow Claw"
+        ],
         "elite_cm": [
             "Meteor Mash"
         ],
         "shadow": true,
         "shadow_released": true,
+        "mega": [
+            {
+                "types": [
+                    "Steel",
+                    "Psychic"
+                ],
+                "stats": {
+                    "baseStamina": 190,
+                    "baseAttack": 300,
+                    "baseDefense": 289
+                }
+            }
+        ],
         "released": true
     },
     {
@@ -22171,7 +22621,8 @@
         "cm": [
             "Psychic",
             "Outrage",
-            "Thunder"
+            "Thunder",
+            "Aura Sphere"
         ],
         "elite_cm": [
             "Mist Ball"
@@ -22215,7 +22666,8 @@
         "cm": [
             "Psychic",
             "Outrage",
-            "Thunder"
+            "Thunder",
+            "Aura Sphere"
         ],
         "elite_cm": [
             "Mist Ball"
@@ -22259,7 +22711,8 @@
         "cm": [
             "Psychic",
             "Outrage",
-            "Thunder"
+            "Thunder",
+            "Aura Sphere"
         ],
         "elite_cm": [
             "Mist Ball"
@@ -22302,7 +22755,8 @@
         "cm": [
             "Psychic",
             "Dragon Claw",
-            "Solar Beam"
+            "Solar Beam",
+            "Aura Sphere"
         ],
         "elite_cm": [
             "Luster Purge"
@@ -22345,7 +22799,8 @@
         "cm": [
             "Psychic",
             "Dragon Claw",
-            "Solar Beam"
+            "Solar Beam",
+            "Aura Sphere"
         ],
         "elite_cm": [
             "Luster Purge"
@@ -22388,7 +22843,8 @@
         "cm": [
             "Psychic",
             "Dragon Claw",
-            "Solar Beam"
+            "Solar Beam",
+            "Aura Sphere"
         ],
         "elite_cm": [
             "Luster Purge"
@@ -22560,7 +23016,8 @@
         "cm": [
             "Dazzling Gleam",
             "Psychic",
-            "Doom Desire"
+            "Doom Desire",
+            "Aura Sphere"
         ],
         "shadow": false,
         "shadow_released": false,
@@ -22812,7 +23269,8 @@
         },
         "fm": [
             "Bite",
-            "Razor Leaf"
+            "Razor Leaf",
+            "Mud Slap"
         ],
         "cm": [
             "Stone Edge",
@@ -22842,7 +23300,8 @@
         },
         "fm": [
             "Bite",
-            "Razor Leaf"
+            "Razor Leaf",
+            "Mud Slap"
         ],
         "cm": [
             "Stone Edge",
@@ -23083,7 +23542,8 @@
         "fm": [
             "Waterfall",
             "Metal Claw",
-            "Steel Wing"
+            "Steel Wing",
+            "Metal Sound"
         ],
         "cm": [
             "Hydro Pump",
@@ -23969,7 +24429,8 @@
         "cm": [
             "Thunder",
             "Thunderbolt",
-            "Thunder Punch"
+            "Thunder Punch",
+            "Hyper Fang"
         ],
         "shadow": false,
         "shadow_released": false,
@@ -24873,6 +25334,29 @@
         "released": true
     },
     {
+        "id": 440,
+        "name": "Happiny",
+        "form": "Normal",
+        "types": [
+            "Normal"
+        ],
+        "stats": {
+            "baseStamina": 225,
+            "baseAttack": 25,
+            "baseDefense": 77
+        },
+        "fm": [
+            "Pound",
+            "Zen Headbutt"
+        ],
+        "cm": [
+            "Psychic"
+        ],
+        "shadow": false,
+        "shadow_released": false,
+        "released": true
+    },
+    {
         "id": 441,
         "name": "Chatot",
         "form": "Normal",
@@ -25050,7 +25534,8 @@
             "Outrage",
             "Earthquake",
             "Fire Blast",
-            "Sand Tomb"
+            "Sand Tomb",
+            "Breaking Swipe"
         ],
         "elite_cm": [
             "Earth Power"
@@ -25093,7 +25578,8 @@
             "Outrage",
             "Earthquake",
             "Fire Blast",
-            "Sand Tomb"
+            "Sand Tomb",
+            "Breaking Swipe"
         ],
         "elite_cm": [
             "Earth Power"
@@ -25480,13 +25966,15 @@
         "fm": [
             "Poison Jab",
             "Counter",
-            "Mud Shot"
+            "Mud Shot",
+            "Poison Sting"
         ],
         "cm": [
             "Dynamic Punch",
             "Mud Bomb",
             "Sludge Bomb",
-            "Shadow Ball"
+            "Shadow Ball",
+            "Drain Punch"
         ],
         "shadow": true,
         "shadow_released": true,
@@ -26127,7 +26615,8 @@
         "fm": [
             "Air Slash",
             "Hidden Power",
-            "Charm"
+            "Charm",
+            "Peck"
         ],
         "cm": [
             "Ancient Power",
@@ -27122,6 +27611,9 @@
             "Focus Blast",
             "Thunder"
         ],
+        "elite_cm": [
+            "Crush Grip"
+        ],
         "shadow": true,
         "shadow_released": true,
         "class": "POKEMON_CLASS_LEGENDARY",
@@ -27152,7 +27644,7 @@
         "elite_cm": [
             "Shadow Force"
         ],
-        "shadow": false,
+        "shadow": true,
         "shadow_released": false,
         "class": "POKEMON_CLASS_LEGENDARY",
         "released": true
@@ -27182,8 +27674,8 @@
         "elite_cm": [
             "Shadow Force"
         ],
-        "shadow": false,
-        "shadow_released": false,
+        "shadow": true,
+        "shadow_released": true,
         "class": "POKEMON_CLASS_LEGENDARY",
         "released": true
     },
@@ -27212,8 +27704,8 @@
         "elite_cm": [
             "Shadow Force"
         ],
-        "shadow": false,
-        "shadow_released": false,
+        "shadow": true,
+        "shadow_released": true,
         "class": "POKEMON_CLASS_LEGENDARY",
         "released": true
     },
@@ -27322,7 +27814,7 @@
         "elite_cm": [
             "Sludge Bomb"
         ],
-        "shadow": false,
+        "shadow": true,
         "shadow_released": false,
         "class": "POKEMON_CLASS_MYTHIC",
         "released": true
@@ -27927,7 +28419,8 @@
             "Overheat",
             "Focus Blast",
             "Psychic",
-            "V Create"
+            "V Create",
+            "Psyshock"
         ],
         "shadow": false,
         "shadow_released": false,
@@ -28898,6 +29391,60 @@
         "released": true
     },
     {
+        "id": 529,
+        "name": "Drilbur",
+        "form": "Normal",
+        "types": [
+            "Ground"
+        ],
+        "stats": {
+            "baseStamina": 155,
+            "baseAttack": 154,
+            "baseDefense": 85
+        },
+        "fm": [
+            "Scratch",
+            "Mud Slap"
+        ],
+        "cm": [
+            "Rock Tomb",
+            "Dig",
+            "Drill Run"
+        ],
+        "shadow": true,
+        "shadow_released": true,
+        "released": true
+    },
+    {
+        "id": 530,
+        "name": "Excadrill",
+        "form": "Normal",
+        "types": [
+            "Ground",
+            "Steel"
+        ],
+        "stats": {
+            "baseStamina": 242,
+            "baseAttack": 255,
+            "baseDefense": 129
+        },
+        "fm": [
+            "Metal Claw",
+            "Mud Slap",
+            "Mud Shot"
+        ],
+        "cm": [
+            "Rock Slide",
+            "Earthquake",
+            "Drill Run",
+            "Iron Head",
+            "Scorching Sands"
+        ],
+        "shadow": true,
+        "shadow_released": true,
+        "released": true
+    },
+    {
         "id": 530,
         "name": "Excadrill",
         "form": "Normal",
@@ -29321,7 +29868,8 @@
         },
         "fm": [
             "Bug Bite",
-            "Poison Jab"
+            "Poison Jab",
+            "Poison Sting"
         ],
         "cm": [
             "Megahorn",
@@ -29410,6 +29958,59 @@
         "shadow": false,
         "shadow_released": false,
         "released": true
+    },
+    {
+        "id": 549,
+        "name": "Lilligant",
+        "form": "Normal",
+        "types": [
+            "Grass"
+        ],
+        "stats": {
+            "baseStamina": 172,
+            "baseAttack": 214,
+            "baseDefense": 155
+        },
+        "fm": [
+            "Charm",
+            "Hidden Power",
+            "Magical Leaf"
+        ],
+        "cm": [
+            "Petal Blizzard",
+            "Hyper Beam",
+            "Solar Beam"
+        ],
+        "shadow": false,
+        "shadow_released": false,
+        "released": true
+    },
+    {
+        "id": 549,
+        "name": "Lilligant",
+        "form": "Hisuian",
+        "types": [
+            "Grass",
+            "Fighting"
+        ],
+        "stats": {
+            "baseStamina": 172,
+            "baseAttack": 208,
+            "baseDefense": 159
+        },
+        "fm": [
+            "Magical Leaf",
+            "Bullet Seed"
+        ],
+        "cm": [
+            "Petal Blizzard",
+            "Close Combat",
+            "Solar Beam",
+            "Upper Hand"
+        ],
+        "shadow": false,
+        "shadow_released": false,
+        "released": false
     },
     {
         "id": 549,
@@ -29610,7 +30211,8 @@
             "Earthquake",
             "Crunch",
             "Outrage",
-            "Brick Break"
+            "Brick Break",
+            "Sand Tomb"
         ],
         "shadow": false,
         "shadow_released": false,
@@ -29894,7 +30496,8 @@
         "cm": [
             "Rock Blast",
             "X Scissor",
-            "Rock Slide"
+            "Rock Slide",
+            "Rock Wrecker"
         ],
         "shadow": true,
         "shadow_released": true,
@@ -30291,6 +30894,112 @@
         "released": true
     },
     {
+        "id": 570,
+        "name": "Zorua",
+        "form": "Hisuian",
+        "types": [
+            "Normal",
+            "Ghost"
+        ],
+        "stats": {
+            "baseStamina": 111,
+            "baseAttack": 162,
+            "baseDefense": 79
+        },
+        "fm": [
+            "Scratch",
+            "Snarl"
+        ],
+        "cm": [
+            "Foul Play",
+            "Shadow Ball",
+            "Dark Pulse",
+            "Night Shade"
+        ],
+        "shadow": false,
+        "shadow_released": false,
+        "released": true
+    },
+    {
+        "id": 570,
+        "name": "Zorua",
+        "form": "Normal",
+        "types": [
+            "Dark"
+        ],
+        "stats": {
+            "baseStamina": 120,
+            "baseAttack": 153,
+            "baseDefense": 78
+        },
+        "fm": [
+            "Scratch",
+            "Feint Attack"
+        ],
+        "cm": [
+            "Foul Play",
+            "Aerial Ace",
+            "Dark Pulse",
+            "Night Shade"
+        ],
+        "shadow": false,
+        "shadow_released": false,
+        "released": true
+    },
+    {
+        "id": 571,
+        "name": "Zoroark",
+        "form": "Normal",
+        "types": [
+            "Dark"
+        ],
+        "stats": {
+            "baseStamina": 155,
+            "baseAttack": 250,
+            "baseDefense": 127
+        },
+        "fm": [
+            "Shadow Claw",
+            "Snarl"
+        ],
+        "cm": [
+            "Foul Play",
+            "Sludge Bomb",
+            "Flamethrower",
+            "Night Shade"
+        ],
+        "shadow": false,
+        "shadow_released": false,
+        "released": true
+    },
+    {
+        "id": 571,
+        "name": "Zoroark",
+        "form": "Hisuian",
+        "types": [
+            "Normal",
+            "Ghost"
+        ],
+        "stats": {
+            "baseStamina": 146,
+            "baseAttack": 261,
+            "baseDefense": 128
+        },
+        "fm": [
+            "Shadow Claw",
+            "Snarl"
+        ],
+        "cm": [
+            "Foul Play",
+            "Sludge Bomb",
+            "Flamethrower",
+            "Shadow Ball"
+        ],
+        "shadow": false,
+        "shadow_released": false,
+        "released": true
+    },
+    {
         "id": 571,
         "name": "Zoroark",
         "form": "Normal",
@@ -30512,6 +31221,9 @@
             "Shadow Ball",
             "Thunder",
             "Psyshock"
+        ],
+        "elite_fm": [
+            "Charm"
         ],
         "shadow": true,
         "shadow_released": true,
@@ -31901,6 +32613,33 @@
         "released": true
     },
     {
+        "id": 615,
+        "name": "Cryogonal",
+        "form": "Normal",
+        "types": [
+            "Ice"
+        ],
+        "stats": {
+            "baseStamina": 190,
+            "baseAttack": 190,
+            "baseDefense": 218
+        },
+        "fm": [
+            "Ice Shard",
+            "Frost Breath"
+        ],
+        "cm": [
+            "Aurora Beam",
+            "Night Slash",
+            "Solar Beam",
+            "Water Pulse",
+            "Triple Axel"
+        ],
+        "shadow": false,
+        "shadow_released": false,
+        "released": true
+    },
+    {
         "id": 616,
         "name": "Shelmet",
         "form": "Normal",
@@ -32053,7 +32792,8 @@
         "cm": [
             "Brick Break",
             "Low Sweep",
-            "Focus Blast"
+            "Focus Blast",
+            "Drain Punch"
         ],
         "elite_cm": [
             "High Jump Kick"
@@ -32084,7 +32824,8 @@
             "Grass Knot",
             "Stone Edge",
             "Blaze Kick",
-            "Brutal Swing"
+            "Brutal Swing",
+            "Drain Punch"
         ],
         "shadow": false,
         "shadow_released": false,
@@ -32109,7 +32850,8 @@
         "cm": [
             "Dragon Claw",
             "Night Slash",
-            "Hyper Beam"
+            "Hyper Beam",
+            "Rock Tomb"
         ],
         "shadow": false,
         "shadow_released": false,
@@ -32484,7 +33226,7 @@
             "Crunch",
             "Body Slam"
         ],
-        "shadow": false,
+        "shadow": true,
         "shadow_released": false,
         "released": true
     },
@@ -32510,7 +33252,7 @@
             "Dark Pulse",
             "Body Slam"
         ],
-        "shadow": false,
+        "shadow": true,
         "shadow_released": false,
         "released": true
     },
@@ -32539,7 +33281,7 @@
         "elite_cm": [
             "Brutal Swing"
         ],
-        "shadow": false,
+        "shadow": true,
         "shadow_released": false,
         "released": true
     },
@@ -32711,8 +33453,8 @@
             "Hyper Beam",
             "Hurricane"
         ],
-        "shadow": false,
-        "shadow_released": false,
+        "shadow": true,
+        "shadow_released": true,
         "class": "POKEMON_CLASS_LEGENDARY",
         "released": true
     },
@@ -32738,8 +33480,8 @@
             "Hyper Beam",
             "Hurricane"
         ],
-        "shadow": false,
-        "shadow_released": false,
+        "shadow": true,
+        "shadow_released": true,
         "class": "POKEMON_CLASS_LEGENDARY",
         "released": true
     },
@@ -32768,8 +33510,8 @@
         "elite_cm": [
             "Bleakwind Storm"
         ],
-        "shadow": false,
-        "shadow_released": false,
+        "shadow": true,
+        "shadow_released": true,
         "class": "POKEMON_CLASS_LEGENDARY",
         "released": true
     },
@@ -33631,7 +34373,8 @@
             "Flamethrower",
             "Flame Charge",
             "Fire Blast",
-            "Mystical Fire"
+            "Mystical Fire",
+            "Psyshock"
         ],
         "elite_cm": [
             "Blast Burn"
@@ -33797,8 +34540,8 @@
             "Swift",
             "Fly"
         ],
-        "shadow": false,
-        "shadow_released": false,
+        "shadow": true,
+        "shadow_released": true,
         "released": true
     },
     {
@@ -33825,8 +34568,8 @@
             "Flame Charge",
             "Fly"
         ],
-        "shadow": false,
-        "shadow_released": false,
+        "shadow": true,
+        "shadow_released": true,
         "released": true
     },
     {
@@ -33857,8 +34600,8 @@
         "elite_fm": [
             "Incinerate"
         ],
-        "shadow": false,
-        "shadow_released": false,
+        "shadow": true,
+        "shadow_released": true,
         "released": true
     },
     {
@@ -35813,6 +36556,9 @@
             "Disarming Voice",
             "Trailblaze"
         ],
+        "elite_cm": [
+            "488"
+        ],
         "shadow": false,
         "shadow_released": false,
         "released": true
@@ -35841,6 +36587,9 @@
             "Psychic",
             "Disarming Voice",
             "Trailblaze"
+        ],
+        "elite_cm": [
+            "488"
         ],
         "shadow": false,
         "shadow_released": false,
@@ -35871,6 +36620,9 @@
             "Disarming Voice",
             "Trailblaze"
         ],
+        "elite_cm": [
+            "488"
+        ],
         "shadow": false,
         "shadow_released": false,
         "released": true
@@ -35899,6 +36651,9 @@
             "Psychic",
             "Disarming Voice",
             "Trailblaze"
+        ],
+        "elite_cm": [
+            "488"
         ],
         "shadow": false,
         "shadow_released": false,
@@ -35929,6 +36684,9 @@
             "Disarming Voice",
             "Trailblaze"
         ],
+        "elite_cm": [
+            "488"
+        ],
         "shadow": false,
         "shadow_released": false,
         "released": true
@@ -35957,6 +36715,9 @@
             "Psychic",
             "Disarming Voice",
             "Trailblaze"
+        ],
+        "elite_cm": [
+            "488"
         ],
         "shadow": false,
         "shadow_released": false,
@@ -36474,10 +37235,14 @@
             "Steel",
             "Ghost"
         ],
-        "stats": {},
+        "stats": {
+            "baseStamina": 128,
+            "baseAttack": 135,
+            "baseDefense": 139
+        },
         "fm": [
-            "Tackle",
-            "Fury Cutter"
+            "Psycho Cut",
+            "Tackle"
         ],
         "cm": [
             "Iron Head",
@@ -36495,10 +37260,14 @@
             "Steel",
             "Ghost"
         ],
-        "stats": {},
+        "stats": {
+            "baseStamina": 153,
+            "baseAttack": 188,
+            "baseDefense": 206
+        },
         "fm": [
             "Psycho Cut",
-            "Fury Cutter"
+            "Tackle"
         ],
         "cm": [
             "Iron Head",
@@ -36516,10 +37285,66 @@
             "Steel",
             "Ghost"
         ],
-        "stats": {},
+        "stats": {
+            "baseStamina": 155,
+            "baseAttack": 97,
+            "baseDefense": 272
+        },
         "fm": [
             "Psycho Cut",
-            "Fury Cutter"
+            "Air Slash"
+        ],
+        "cm": [
+            "Flash Cannon",
+            "Gyro Ball",
+            "Shadow Ball"
+        ],
+        "shadow": false,
+        "shadow_released": false,
+        "released": false
+    },
+    {
+        "id": 681,
+        "name": "Aegislash",
+        "form": "Blade",
+        "types": [
+            "Steel",
+            "Ghost"
+        ],
+        "stats": {
+            "baseStamina": 155,
+            "baseAttack": 272,
+            "baseDefense": 97
+        },
+        "fm": [
+            "Psycho Cut",
+            "Air Slash"
+        ],
+        "cm": [
+            "Flash Cannon",
+            "Gyro Ball",
+            "Shadow Ball"
+        ],
+        "shadow": false,
+        "shadow_released": false,
+        "released": false
+    },
+    {
+        "id": 681,
+        "name": "Aegislash",
+        "form": "Shield",
+        "types": [
+            "Steel",
+            "Ghost"
+        ],
+        "stats": {
+            "baseStamina": 155,
+            "baseAttack": 97,
+            "baseDefense": 272
+        },
+        "fm": [
+            "Psycho Cut",
+            "Air Slash"
         ],
         "cm": [
             "Flash Cannon",
@@ -36574,7 +37399,8 @@
             "Moonblast",
             "Thunderbolt",
             "Psychic",
-            "Draining Kiss"
+            "Draining Kiss",
+            "Psyshock"
         ],
         "shadow": false,
         "shadow_released": false,
@@ -36922,7 +37748,8 @@
         "cm": [
             "Stomp",
             "Ancient Power",
-            "Dragon Claw"
+            "Dragon Claw",
+            "Rock Tomb"
         ],
         "shadow": true,
         "shadow_released": true,
@@ -36951,7 +37778,8 @@
             "Stone Edge",
             "Outrage",
             "Earthquake",
-            "Meteor Beam"
+            "Meteor Beam",
+            "Rock Tomb"
         ],
         "shadow": true,
         "shadow_released": true,
@@ -37252,8 +38080,8 @@
             "Shadow Ball",
             "Foul Play"
         ],
-        "shadow": false,
-        "shadow_released": false,
+        "shadow": true,
+        "shadow_released": true,
         "released": true
     },
     {
@@ -37278,8 +38106,8 @@
             "Shadow Ball",
             "Foul Play"
         ],
-        "shadow": false,
-        "shadow_released": false,
+        "shadow": true,
+        "shadow_released": true,
         "released": true
     },
     {
@@ -38331,7 +39159,9 @@
             "Flame Charge",
             "Dark Pulse",
             "Blaze Kick",
-            "Darkest Lariat"
+            "Darkest Lariat",
+            "Brutal Swing",
+            "Drain Punch"
         ],
         "elite_cm": [
             "Blast Burn"
@@ -38443,8 +39273,8 @@
             "Aerial Ace",
             "Sky Attack"
         ],
-        "shadow": false,
-        "shadow_released": false,
+        "shadow": true,
+        "shadow_released": true,
         "released": true
     },
     {
@@ -38469,8 +39299,8 @@
             "Rock Blast",
             "Sky Attack"
         ],
-        "shadow": false,
-        "shadow_released": false,
+        "shadow": true,
+        "shadow_released": true,
         "released": true
     },
     {
@@ -38496,8 +39326,8 @@
             "Rock Blast",
             "Flash Cannon"
         ],
-        "shadow": false,
-        "shadow_released": false,
+        "shadow": true,
+        "shadow_released": true,
         "released": true
     },
     {
@@ -38571,8 +39401,8 @@
             "Vice Grip",
             "Crunch"
         ],
-        "shadow": false,
-        "shadow_released": false,
+        "shadow": true,
+        "shadow_released": true,
         "released": true
     },
     {
@@ -38600,8 +39430,8 @@
         "elite_fm": [
             "Volt Switch"
         ],
-        "shadow": false,
-        "shadow_released": false,
+        "shadow": true,
+        "shadow_released": true,
         "released": true
     },
     {
@@ -38631,8 +39461,8 @@
         "elite_fm": [
             "Volt Switch"
         ],
-        "shadow": false,
-        "shadow_released": false,
+        "shadow": true,
+        "shadow_released": true,
         "released": true
     },
     {
@@ -39502,6 +40332,66 @@
         "released": true
     },
     {
+        "id": 760,
+        "name": "Bewear",
+        "form": "Normal",
+        "types": [
+            "Normal",
+            "Fighting"
+        ],
+        "stats": {
+            "baseStamina": 260,
+            "baseAttack": 226,
+            "baseDefense": 141
+        },
+        "fm": [
+            "Tackle",
+            "Low Kick",
+            "Shadow Claw"
+        ],
+        "cm": [
+            "Super Power",
+            "Payback",
+            "Stomp"
+        ],
+        "elite_cm": [
+            "Drain Punch"
+        ],
+        "shadow": false,
+        "shadow_released": false,
+        "released": true
+    },
+    {
+        "id": 760,
+        "name": "Bewear",
+        "form": "Normal",
+        "types": [
+            "Normal",
+            "Fighting"
+        ],
+        "stats": {
+            "baseStamina": 260,
+            "baseAttack": 226,
+            "baseDefense": 141
+        },
+        "fm": [
+            "Tackle",
+            "Low Kick",
+            "Shadow Claw"
+        ],
+        "cm": [
+            "Super Power",
+            "Payback",
+            "Stomp"
+        ],
+        "elite_cm": [
+            "Drain Punch"
+        ],
+        "shadow": false,
+        "shadow_released": false,
+        "released": true
+    },
+    {
         "id": 761,
         "name": "Bounsweet",
         "form": "Normal",
@@ -39657,7 +40547,8 @@
             "Brick Break",
             "Close Combat",
             "Super Power",
-            "Brutal Swing"
+            "Brutal Swing",
+            "Drain Punch"
         ],
         "shadow": false,
         "shadow_released": false,
@@ -39817,6 +40708,7 @@
         ],
         "shadow": false,
         "shadow_released": false,
+        "class": "POKEMON_CLASS_LEGENDARY",
         "released": false
     },
     {
@@ -39844,6 +40736,7 @@
         ],
         "shadow": false,
         "shadow_released": false,
+        "class": "POKEMON_CLASS_LEGENDARY",
         "released": false
     },
     {
@@ -39871,6 +40764,7 @@
         ],
         "shadow": false,
         "shadow_released": false,
+        "class": "POKEMON_CLASS_LEGENDARY",
         "released": false
     },
     {
@@ -39898,6 +40792,7 @@
         ],
         "shadow": false,
         "shadow_released": false,
+        "class": "POKEMON_CLASS_LEGENDARY",
         "released": false
     },
     {
@@ -39925,6 +40820,7 @@
         ],
         "shadow": false,
         "shadow_released": false,
+        "class": "POKEMON_CLASS_LEGENDARY",
         "released": false
     },
     {
@@ -39952,6 +40848,7 @@
         ],
         "shadow": false,
         "shadow_released": false,
+        "class": "POKEMON_CLASS_LEGENDARY",
         "released": false
     },
     {
@@ -39979,6 +40876,7 @@
         ],
         "shadow": false,
         "shadow_released": false,
+        "class": "POKEMON_CLASS_LEGENDARY",
         "released": false
     },
     {
@@ -40006,6 +40904,7 @@
         ],
         "shadow": false,
         "shadow_released": false,
+        "class": "POKEMON_CLASS_LEGENDARY",
         "released": false
     },
     {
@@ -40033,6 +40932,7 @@
         ],
         "shadow": false,
         "shadow_released": false,
+        "class": "POKEMON_CLASS_LEGENDARY",
         "released": false
     },
     {
@@ -40060,6 +40960,7 @@
         ],
         "shadow": false,
         "shadow_released": false,
+        "class": "POKEMON_CLASS_LEGENDARY",
         "released": false
     },
     {
@@ -40087,6 +40988,7 @@
         ],
         "shadow": false,
         "shadow_released": false,
+        "class": "POKEMON_CLASS_LEGENDARY",
         "released": false
     },
     {
@@ -40114,6 +41016,7 @@
         ],
         "shadow": false,
         "shadow_released": false,
+        "class": "POKEMON_CLASS_LEGENDARY",
         "released": false
     },
     {
@@ -40141,6 +41044,7 @@
         ],
         "shadow": false,
         "shadow_released": false,
+        "class": "POKEMON_CLASS_LEGENDARY",
         "released": false
     },
     {
@@ -40168,6 +41072,7 @@
         ],
         "shadow": false,
         "shadow_released": false,
+        "class": "POKEMON_CLASS_LEGENDARY",
         "released": false
     },
     {
@@ -40195,6 +41100,7 @@
         ],
         "shadow": false,
         "shadow_released": false,
+        "class": "POKEMON_CLASS_LEGENDARY",
         "released": false
     },
     {
@@ -40222,6 +41128,7 @@
         ],
         "shadow": false,
         "shadow_released": false,
+        "class": "POKEMON_CLASS_LEGENDARY",
         "released": false
     },
     {
@@ -40249,6 +41156,7 @@
         ],
         "shadow": false,
         "shadow_released": false,
+        "class": "POKEMON_CLASS_LEGENDARY",
         "released": false
     },
     {
@@ -40276,6 +41184,7 @@
         ],
         "shadow": false,
         "shadow_released": false,
+        "class": "POKEMON_CLASS_LEGENDARY",
         "released": false
     },
     {
@@ -40303,6 +41212,7 @@
         ],
         "shadow": false,
         "shadow_released": false,
+        "class": "POKEMON_CLASS_LEGENDARY",
         "released": false
     },
     {
@@ -40330,6 +41240,7 @@
         ],
         "shadow": false,
         "shadow_released": false,
+        "class": "POKEMON_CLASS_LEGENDARY",
         "released": false
     },
     {
@@ -40587,7 +41498,9 @@
             "Overheat",
             "Flamethrower",
             "Dragon Pulse",
-            "Flash Cannon"
+            "Flash Cannon",
+            "Brutal Swing",
+            "Dragon Claw"
         ],
         "shadow": false,
         "shadow_released": false,
@@ -40767,12 +41680,14 @@
         },
         "fm": [
             "Astonish",
-            "Shadow Claw"
+            "Shadow Claw",
+            "Metal Sound"
         ],
         "cm": [
             "Power Whip",
             "Shadow Ball",
-            "Heavy Slam"
+            "Heavy Slam",
+            "Wrap"
         ],
         "shadow": false,
         "shadow_released": false,
@@ -40823,7 +41738,8 @@
         "cm": [
             "Dragon Claw",
             "Brick Break",
-            "Dragon Pulse"
+            "Dragon Pulse",
+            "Rock Tomb"
         ],
         "shadow": false,
         "shadow_released": false,
@@ -40844,14 +41760,19 @@
         },
         "fm": [
             "Poison Jab",
-            "Dragon Tail"
+            "Dragon Tail",
+            "Metal Sound"
         ],
         "cm": [
             "Dragon Claw",
             "Close Combat",
             "Flamethrower",
             "Boomburst",
-            "Brick Break"
+            "Brick Break",
+            "Upper Hand"
+        ],
+        "elite_cm": [
+            "Clanging Scales"
         ],
         "shadow": false,
         "shadow_released": false,
@@ -41071,7 +41992,8 @@
         },
         "fm": [
             "Confusion",
-            "Air Slash"
+            "Air Slash",
+            "Shadow Claw"
         ],
         "cm": [
             "Shadow Ball",
@@ -42060,7 +42982,8 @@
             "Payback"
         ],
         "elite_cm": [
-            "Iron Head"
+            "Iron Head",
+            "Air Cutter"
         ],
         "shadow": false,
         "shadow_released": false,
@@ -43264,7 +44187,8 @@
         },
         "fm": [
             "Metal Claw",
-            "Shadow Claw"
+            "Shadow Claw",
+            "Metal Sound"
         ],
         "cm": [
             "Iron Head",
@@ -43291,7 +44215,8 @@
         },
         "fm": [
             "Metal Claw",
-            "Shadow Claw"
+            "Shadow Claw",
+            "Metal Sound"
         ],
         "cm": [
             "Iron Head",
@@ -44422,9 +45347,12 @@
             "Poison Jab"
         ],
         "cm": [
-            "Cross Poison",
+            "Sludge Bomb",
             "Dragon Pulse",
             "Flamethrower"
+        ],
+        "elite_cm": [
+            "482"
         ],
         "shadow": false,
         "shadow_released": false,
@@ -44449,10 +45377,12 @@
             "Poison Jab"
         ],
         "cm": [
-            "Cross Poison",
-            "Dragon Pulse",
-            "Flamethrower",
-            "Hyper Beam"
+            "Sludge Bomb",
+            "Hyper Beam",
+            "Flamethrower"
+        ],
+        "elite_cm": [
+            "482"
         ],
         "shadow": false,
         "shadow_released": false,
@@ -44477,9 +45407,12 @@
             "Poison Jab"
         ],
         "cm": [
-            "Cross Poison",
+            "Sludge Bomb",
             "Dragon Pulse",
             "Flamethrower"
+        ],
+        "elite_cm": [
+            "482"
         ],
         "shadow": false,
         "shadow_released": false,
@@ -44645,6 +45578,9 @@
             "Thunder",
             "Zap Cannon"
         ],
+        "elite_cm": [
+            "Thunder Cage"
+        ],
         "shadow": false,
         "shadow_released": false,
         "class": "POKEMON_CLASS_LEGENDARY",
@@ -44670,6 +45606,12 @@
             "Outrage",
             "Dragon Pulse",
             "Breaking Swipe"
+        ],
+        "elite_fm": [
+            "Dragon Breath"
+        ],
+        "elite_cm": [
+            "Dragon Energy"
         ],
         "shadow": false,
         "shadow_released": false,
@@ -44881,7 +45823,8 @@
         },
         "fm": [
             "Quick Attack",
-            "Air Slash"
+            "Air Slash",
+            "Fury Cutter"
         ],
         "cm": [
             "X Scissor",
@@ -44976,8 +45919,8 @@
             "Dark Pulse",
             "Shadow Ball"
         ],
-        "shadow": false,
-        "shadow_released": false,
+        "shadow": true,
+        "shadow_released": true,
         "released": true
     },
     {
@@ -45210,7 +46153,8 @@
         },
         "fm": [
             "Incinerate",
-            "Bite"
+            "Bite",
+            "Hex"
         ],
         "cm": [
             "Flamethrower",
@@ -45297,7 +46241,11 @@
             "Aqua Jet",
             "Aerial Ace",
             "Liquidation",
-            "Close Combat"
+            "Close Combat",
+            "487"
+        ],
+        "elite_cm": [
+            "Hydro Cannon"
         ],
         "shadow": false,
         "shadow_released": false,
@@ -45521,7 +46469,8 @@
         },
         "fm": [
             "Spark",
-            "Charge Beam"
+            "Charge Beam",
+            "Thunder Shock"
         ],
         "cm": [
             "Thunderbolt",
@@ -45547,7 +46496,8 @@
         },
         "fm": [
             "Spark",
-            "Charge Beam"
+            "Charge Beam",
+            "Thunder Shock"
         ],
         "cm": [
             "Thunderbolt",
@@ -45575,7 +46525,8 @@
         "fm": [
             "Spark",
             "Charge Beam",
-            "Low Kick"
+            "Low Kick",
+            "Thunder Shock"
         ],
         "cm": [
             "Thunderbolt",
@@ -46881,7 +47832,8 @@
         },
         "fm": [
             "Lick",
-            "Poison Jab"
+            "Poison Jab",
+            "Metal Sound"
         ],
         "cm": [
             "Acid Spray",
@@ -46907,7 +47859,8 @@
         },
         "fm": [
             "Lick",
-            "Poison Jab"
+            "Poison Jab",
+            "Metal Sound"
         ],
         "cm": [
             "Acid Spray",
@@ -47889,6 +48842,50 @@
         "released": true
     },
     {
+        "id": 999,
+        "name": "Gimmighoul",
+        "form": "Normal",
+        "types": [
+            "Ghost"
+        ],
+        "stats": {
+            "baseStamina": 128,
+            "baseAttack": 140,
+            "baseDefense": 76
+        },
+        "fm": [
+            "Astonish"
+        ],
+        "cm": [
+            "Shadow Ball"
+        ],
+        "shadow": false,
+        "shadow_released": false,
+        "released": true
+    },
+    {
+        "id": 999,
+        "name": "Gimmighoul",
+        "form": "Normal",
+        "types": [
+            "Ghost"
+        ],
+        "stats": {
+            "baseStamina": 128,
+            "baseAttack": 140,
+            "baseDefense": 76
+        },
+        "fm": [
+            "Astonish"
+        ],
+        "cm": [
+            "Shadow Ball"
+        ],
+        "shadow": false,
+        "shadow_released": false,
+        "released": true
+    },
+    {
         "id": 1000,
         "name": "Gholdengo",
         "form": "Normal",
@@ -47908,7 +48905,8 @@
         "cm": [
             "Shadow Ball",
             "Dazzling Gleam",
-            "Focus Blast"
+            "Focus Blast",
+            "Power Gem"
         ],
         "shadow": false,
         "shadow_released": false,
@@ -48179,5 +49177,542 @@
         "shadow_released": false,
         "class": "POKEMON_CLASS_LEGENDARY",
         "released": false
+    },
+    {
+        "id": 1009,
+        "name": "Walking Wake",
+        "form": "Normal",
+        "types": [
+            "Water",
+            "Dragon"
+        ],
+        "stats": {
+            "baseStamina": 203,
+            "baseAttack": 233,
+            "baseDefense": 171
+        },
+        "fm": [
+            "Splash"
+        ],
+        "cm": [
+            "Struggle"
+        ],
+        "shadow": false,
+        "shadow_released": false,
+        "class": "POKEMON_CLASS_LEGENDARY",
+        "released": true
+    },
+    {
+        "id": 1010,
+        "name": "Iron Leaves",
+        "form": "Normal",
+        "types": [
+            "Grass",
+            "Psychic"
+        ],
+        "stats": {
+            "baseStamina": 189,
+            "baseAttack": 236,
+            "baseDefense": 194
+        },
+        "fm": [
+            "Splash"
+        ],
+        "cm": [
+            "Struggle"
+        ],
+        "shadow": false,
+        "shadow_released": false,
+        "class": "POKEMON_CLASS_LEGENDARY",
+        "released": true
+    },
+    {
+        "id": 1011,
+        "name": "Dipplin",
+        "form": "Normal",
+        "types": [
+            "Grass",
+            "Dragon"
+        ],
+        "stats": {
+            "baseStamina": 190,
+            "baseAttack": 173,
+            "baseDefense": 184
+        },
+        "fm": [
+            "Bullet Seed",
+            "Dragon Tail",
+            "Rollout"
+        ],
+        "cm": [
+            "Dragon Pulse",
+            "Outrage",
+            "Seed Bomb"
+        ],
+        "shadow": false,
+        "shadow_released": false,
+        "released": true
+    },
+    {
+        "id": 1012,
+        "name": "Poltchageist",
+        "form": "Normal",
+        "types": [
+            "Grass",
+            "Ghost"
+        ],
+        "stats": {
+            "baseStamina": 120,
+            "baseAttack": 134,
+            "baseDefense": 96
+        },
+        "fm": [
+            "Astonish",
+            "Magical Leaf"
+        ],
+        "cm": [
+            "Shadow Ball",
+            "Energy Ball",
+            "Poltergeist"
+        ],
+        "shadow": false,
+        "shadow_released": false,
+        "released": true
+    },
+    {
+        "id": 1012,
+        "name": "Poltchageist",
+        "form": "Normal",
+        "types": [
+            "Grass",
+            "Ghost"
+        ],
+        "stats": {
+            "baseStamina": 120,
+            "baseAttack": 134,
+            "baseDefense": 96
+        },
+        "fm": [
+            "Astonish",
+            "Magical Leaf"
+        ],
+        "cm": [
+            "Shadow Ball",
+            "Energy Ball",
+            "Poltergeist"
+        ],
+        "shadow": false,
+        "shadow_released": false,
+        "released": true
+    },
+    {
+        "id": 1012,
+        "name": "Poltchageist",
+        "form": "Normal",
+        "types": [
+            "Grass",
+            "Ghost"
+        ],
+        "stats": {
+            "baseStamina": 120,
+            "baseAttack": 134,
+            "baseDefense": 96
+        },
+        "fm": [
+            "Astonish",
+            "Magical Leaf"
+        ],
+        "cm": [
+            "Shadow Ball",
+            "Energy Ball",
+            "Poltergeist"
+        ],
+        "shadow": false,
+        "shadow_released": false,
+        "released": true
+    },
+    {
+        "id": 1013,
+        "name": "Sinistcha",
+        "form": "Normal",
+        "types": [
+            "Grass",
+            "Ghost"
+        ],
+        "stats": {
+            "baseStamina": 174,
+            "baseAttack": 225,
+            "baseDefense": 191
+        },
+        "fm": [
+            "Astonish",
+            "Magical Leaf"
+        ],
+        "cm": [
+            "Shadow Ball",
+            "Energy Ball",
+            "Poltergeist"
+        ],
+        "shadow": false,
+        "shadow_released": false,
+        "released": true
+    },
+    {
+        "id": 1013,
+        "name": "Sinistcha",
+        "form": "Normal",
+        "types": [
+            "Grass",
+            "Ghost"
+        ],
+        "stats": {
+            "baseStamina": 174,
+            "baseAttack": 225,
+            "baseDefense": 191
+        },
+        "fm": [
+            "Astonish",
+            "Magical Leaf"
+        ],
+        "cm": [
+            "Shadow Ball",
+            "Energy Ball",
+            "Poltergeist"
+        ],
+        "shadow": false,
+        "shadow_released": false,
+        "released": true
+    },
+    {
+        "id": 1013,
+        "name": "Sinistcha",
+        "form": "Normal",
+        "types": [
+            "Grass",
+            "Ghost"
+        ],
+        "stats": {
+            "baseStamina": 174,
+            "baseAttack": 225,
+            "baseDefense": 191
+        },
+        "fm": [
+            "Astonish",
+            "Magical Leaf"
+        ],
+        "cm": [
+            "Shadow Ball",
+            "Energy Ball",
+            "Poltergeist"
+        ],
+        "shadow": false,
+        "shadow_released": false,
+        "released": true
+    },
+    {
+        "id": 1014,
+        "name": "Okidogi",
+        "form": "Normal",
+        "types": [
+            "Poison",
+            "Fighting"
+        ],
+        "stats": {
+            "baseStamina": 186,
+            "baseAttack": 220,
+            "baseDefense": 191
+        },
+        "fm": [
+            "Poison Jab",
+            "Force Palm"
+        ],
+        "cm": [
+            "Super Power",
+            "Upper Hand",
+            "Sludge Bomb"
+        ],
+        "shadow": false,
+        "shadow_released": false,
+        "class": "POKEMON_CLASS_LEGENDARY",
+        "released": true
+    },
+    {
+        "id": 1015,
+        "name": "Munkidori",
+        "form": "Normal",
+        "types": [
+            "Poison",
+            "Psychic"
+        ],
+        "stats": {
+            "baseStamina": 186,
+            "baseAttack": 238,
+            "baseDefense": 157
+        },
+        "fm": [
+            "Poison Jab",
+            "Confusion"
+        ],
+        "cm": [
+            "Futuresight",
+            "Psychic",
+            "Sludge Bomb"
+        ],
+        "shadow": false,
+        "shadow_released": false,
+        "class": "POKEMON_CLASS_LEGENDARY",
+        "released": true
+    },
+    {
+        "id": 1016,
+        "name": "Fezandipiti",
+        "form": "Normal",
+        "types": [
+            "Poison",
+            "Fairy"
+        ],
+        "stats": {
+            "baseStamina": 186,
+            "baseAttack": 169,
+            "baseDefense": 208
+        },
+        "fm": [
+            "Poison Jab",
+            "Charm"
+        ],
+        "cm": [
+            "Moonblast",
+            "Disarming Voice",
+            "Sludge Bomb"
+        ],
+        "shadow": false,
+        "shadow_released": false,
+        "class": "POKEMON_CLASS_LEGENDARY",
+        "released": true
+    },
+    {
+        "id": 1017,
+        "name": "Ogerpon",
+        "form": "Normal",
+        "types": [
+            "Grass"
+        ],
+        "stats": {
+            "baseStamina": 173,
+            "baseAttack": 219,
+            "baseDefense": 178
+        },
+        "fm": [
+            "Vine Whip",
+            "Magical Leaf",
+            "Double Kick"
+        ],
+        "cm": [
+            "Power Whip",
+            "Grass Knot",
+            "Play Rough"
+        ],
+        "shadow": false,
+        "shadow_released": false,
+        "class": "POKEMON_CLASS_LEGENDARY",
+        "released": true
+    },
+    {
+        "id": 1018,
+        "name": "Archaludon",
+        "form": "Normal",
+        "types": [
+            "Steel",
+            "Dragon"
+        ],
+        "stats": {
+            "baseStamina": 207,
+            "baseAttack": 250,
+            "baseDefense": 215
+        },
+        "fm": [
+            "Dragon Tail",
+            "Metal Claw"
+        ],
+        "cm": [
+            "Flash Cannon",
+            "Dragon Claw",
+            "Hyper Beam"
+        ],
+        "shadow": false,
+        "shadow_released": false,
+        "released": true
+    },
+    {
+        "id": 1019,
+        "name": "Hydrapple",
+        "form": "Normal",
+        "types": [
+            "Grass",
+            "Dragon"
+        ],
+        "stats": {
+            "baseStamina": 235,
+            "baseAttack": 216,
+            "baseDefense": 186
+        },
+        "fm": [
+            "Bullet Seed",
+            "Dragon Tail",
+            "Rollout"
+        ],
+        "cm": [
+            "Dragon Pulse",
+            "Outrage",
+            "Seed Bomb"
+        ],
+        "shadow": false,
+        "shadow_released": false,
+        "released": true
+    },
+    {
+        "id": 1020,
+        "name": "Gouging Fire",
+        "form": "Normal",
+        "types": [
+            "Fire",
+            "Dragon"
+        ],
+        "stats": {
+            "baseStamina": 213,
+            "baseAttack": 205,
+            "baseDefense": 208
+        },
+        "fm": [
+            "Splash"
+        ],
+        "cm": [
+            "Struggle"
+        ],
+        "shadow": false,
+        "shadow_released": false,
+        "class": "POKEMON_CLASS_LEGENDARY",
+        "released": true
+    },
+    {
+        "id": 1021,
+        "name": "Raging Bolt",
+        "form": "Normal",
+        "types": [
+            "Electric",
+            "Dragon"
+        ],
+        "stats": {
+            "baseStamina": 245,
+            "baseAttack": 235,
+            "baseDefense": 165
+        },
+        "fm": [
+            "Splash"
+        ],
+        "cm": [
+            "Struggle"
+        ],
+        "shadow": false,
+        "shadow_released": false,
+        "class": "POKEMON_CLASS_LEGENDARY",
+        "released": true
+    },
+    {
+        "id": 1022,
+        "name": "Iron Boulder",
+        "form": "Normal",
+        "types": [
+            "Rock",
+            "Psychic"
+        ],
+        "stats": {
+            "baseStamina": 189,
+            "baseAttack": 227,
+            "baseDefense": 195
+        },
+        "fm": [
+            "Splash"
+        ],
+        "cm": [
+            "Struggle"
+        ],
+        "shadow": false,
+        "shadow_released": false,
+        "class": "POKEMON_CLASS_LEGENDARY",
+        "released": true
+    },
+    {
+        "id": 1023,
+        "name": "Iron Crown",
+        "form": "Normal",
+        "types": [
+            "Steel",
+            "Psychic"
+        ],
+        "stats": {
+            "baseStamina": 189,
+            "baseAttack": 221,
+            "baseDefense": 200
+        },
+        "fm": [
+            "Splash"
+        ],
+        "cm": [
+            "Struggle"
+        ],
+        "shadow": false,
+        "shadow_released": false,
+        "class": "POKEMON_CLASS_LEGENDARY",
+        "released": true
+    },
+    {
+        "id": 1024,
+        "name": "Terapagos",
+        "form": "Normal",
+        "types": [
+            "Normal"
+        ],
+        "stats": {
+            "baseStamina": 207,
+            "baseAttack": 126,
+            "baseDefense": 165
+        },
+        "fm": [
+            "Take Down"
+        ],
+        "cm": [
+            "Struggle"
+        ],
+        "shadow": false,
+        "shadow_released": false,
+        "class": "POKEMON_CLASS_LEGENDARY",
+        "released": true
+    },
+    {
+        "id": 1025,
+        "name": "Pecharunt",
+        "form": "Normal",
+        "types": [
+            "Poison",
+            "Ghost"
+        ],
+        "stats": {
+            "baseStamina": 186,
+            "baseAttack": 164,
+            "baseDefense": 248
+        },
+        "fm": [
+            "Astonish"
+        ],
+        "cm": [
+            "Shadow Ball",
+            "Gunk Shot",
+            "Poltergeist"
+        ],
+        "shadow": false,
+        "shadow_released": false,
+        "class": "POKEMON_CLASS_MYTHIC",
+        "released": true
     }
 ]
